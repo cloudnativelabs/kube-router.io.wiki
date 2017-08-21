@@ -2,6 +2,7 @@
 
 ## Top Bar
 - [Github Link](https://github.com/cloudnativelabs/kube-router)
+- [Gitter Link](https://gitter.im/kube-router/Lobby)
 - [Asciinema Link](https://asciinema.org/~CloudnativeLabs)
 - Blog Link (kube-router.io/blog)
 - Documentation Link (kube-router.io/docs)
